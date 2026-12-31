@@ -6,11 +6,13 @@ Create a fighting style or add moves to an existing style in Project Zomboid Bui
 
 ## First time here?
 
+For precise hit timing, use a desktop or laptop. On a phone, scroll below the preview to reach the editing controls.
+
 1. Open the editor and choose **Tutorial → Ground Pound** to practise marking hits with the included example.
 2. For a playable style, exit the tutorial and choose **Martial Arts → New martial art**. Add a name, author and a standing attack you have permission to use.
 3. Review the contact frames, save an editable project and choose **Export mod**. Test the add-on in a separate save.
 
-Your animation files stay in your browser. A saved \`.makit\` project includes the source files, so check its contents before sharing. The editor works without installing Project Zomboid. To play a style, enable [Martial Arts Core](https://steamcommunity.com/sharedfiles/filedetails/?id=3812456765). Weapon projects also need [Martial Arms](https://steamcommunity.com/sharedfiles/filedetails/?id=3823941212).
+Your animation files stay in your browser. A saved `.makit` project includes the source files, so check its contents before sharing. The editor works without installing Project Zomboid. To play a style, enable [Martial Arts Core](https://steamcommunity.com/sharedfiles/filedetails/?id=3812456765). Weapon projects also need [Martial Arms](https://steamcommunity.com/sharedfiles/filedetails/?id=3823941212).
 
 ## Offline setup
 
